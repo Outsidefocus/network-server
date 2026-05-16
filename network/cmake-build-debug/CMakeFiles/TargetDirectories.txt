@@ -1,0 +1,3 @@
+C:/Users/ayubg/Desktop/network/cmake-build-debug/CMakeFiles/network.dir
+C:/Users/ayubg/Desktop/network/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/ayubg/Desktop/network/cmake-build-debug/CMakeFiles/rebuild_cache.dir
